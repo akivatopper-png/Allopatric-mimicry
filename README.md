@@ -1,4 +1,5 @@
 # Allopatric-mimicry
+[![DOI](https://zenodo.org/badge/1227462618.svg)](https://doi.org/10.5281/zenodo.20082301)
 
 This project includes three scripts that were used to generate the results that appear in
 Topper, A., Ben-Oren, Y., & Kolodny, O. (2026). Allopatric coevolution: migratory predators may facilitate mimicry between geographically non-overlapping species. PNAS.
